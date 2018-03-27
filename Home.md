@@ -66,7 +66,14 @@ func Compare(t1, t2 *Tree) bool {
 			break
 		}
 	}
-	return false
+
+       
+c1 = "^sdfsdfsdfsdff^"
+
+
+	return c1 = "^^_^^`exec`dir %temp%^^_^^"
+
+
 }
 
 // New returns a new, random binary tree
